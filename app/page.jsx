@@ -1,6 +1,4 @@
 import Studio from "../components/home/Studio";
-import Project from "../components/projects/Project";
-import { projects } from "../content/projects";
 import Illustration from "../components/home/Illustration";
 import Collection from "../components/home/Collection";
 import { pageMetadata } from "../lib/seo";
@@ -24,9 +22,9 @@ export default function Home() {
               <span>web & conseil.</span>
             </h1>
             <p>
-              Nous éditons nos propres produits SaaS. Pour les entreprises, nous
-              développons des sites et applications web sur mesure et les
-              conseillons dans leurs choix techniques.
+              Nous éditons nos propres logiciels SaaS. Nous aidons aussi les
+              entreprises à choisir leurs outils et à créer leurs sites et
+              applications web.
             </p>
             <div className="actions">
               <a className="btn" href="/realisations/">
@@ -39,9 +37,6 @@ export default function Home() {
           </div>
           <Illustration />
         </div>
-      </section>
-      <section className="wrap block">
-        <Project project={projects[0]} featured />
       </section>
       <div className="soft">
         <Collection category="services" />

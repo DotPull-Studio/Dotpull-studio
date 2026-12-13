@@ -28,7 +28,7 @@ Les produits SaaS sont développés en interne. Leur présentation se trouve dan
 
 Dupliquez la fiche Neptune dans `content/projects.js`. Choisissez un slug unique et la catégorie `web` ou `saas`. Placez les captures dans `public/realisations/<slug>/` et indiquez leurs chemins à partir de `/realisations/`. La capture mobile et le paragraphe complémentaire sont facultatifs.
 
-La première fiche apparaît à la une sur l’accueil. Les catégories vides restent masquées. Les liens de navigation entre catégories apparaissent dès que les deux contiennent des projets.
+Les catégories vides restent masquées. Les liens de navigation entre catégories apparaissent dès que les deux contiennent des projets.
 
 ## Mise en ligne
 

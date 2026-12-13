@@ -65,15 +65,15 @@ span {
 }
 .btn {
   justify-content: center;
-  background: linear-gradient(115deg, #2563eb, #1748d3);
+  background: var(--blue);
   color: white;
   font-size: 0.98rem;
   font-weight: 600;
   min-height: 54px;
   padding: 0 25px;
   border: 0;
-  border-radius: 10px;
-  box-shadow: 0 5px 13px #194ed41a;
+  border-radius: 6px;
+
   transition: 0.2s;
 }
 .btn:hover {
@@ -89,9 +89,7 @@ header .btn {
   display: none;
 }
 .hero {
-  background:
-    radial-gradient(ellipse at 79% 60%, #dfecff 0, transparent 46%),
-    linear-gradient(110deg, #fff 25%, #f3f8ff);
+  background: #fff;
   border-bottom: 1px solid var(--line);
   overflow: hidden;
 }
@@ -114,8 +112,9 @@ header .btn {
 }
 .label:before {
   content: "";
-  width: 32px;
-  height: 3px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
   background: currentColor;
 }
 h1,
@@ -128,7 +127,8 @@ h3 {
 h1 {
   font-size: clamp(3rem, 5.25vw, 4.7rem);
   margin: 23px 0;
-  font-weight: 750;
+  font-weight: 720;
+  letter-spacing: -0.065em;
 }
 p {
   color: #485b74;
@@ -150,8 +150,8 @@ p {
   box-shadow: none;
 }
 .art {
-  width: 114%;
-  margin-left: -4%;
+  width: 110%;
+  margin-left: 0;
   grid-column: 2;
   grid-row: 1;
 }
@@ -164,28 +164,24 @@ h2 {
 .cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 22px;
+  gap: 5vw;
   margin-top: 38px;
 }
 .card {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: clamp(22px, 2.2vw, 36px);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  box-shadow: 0 6px 22px #14357608;
+  padding: 32px 0 0;
+  border-top: 1px solid #afc1dc;
 }
 .card svg {
-  width: 56px;
-  padding: 12px;
+  width: 38px;
   stroke: var(--blue);
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
   fill: none;
-  background: #edf4ff;
-  border-radius: 14px;
+
   margin-bottom: 20px;
 }
 h3 {
@@ -217,7 +213,7 @@ summary:after {
   color: var(--blue);
 }
 .soft {
-  background: #f5f9ff;
+  background: #f8fafc;
 }
 .block.split {
   gap: 9%;
@@ -235,7 +231,7 @@ summary:after {
   font-size: 1rem;
 }
 #contact {
-  background: linear-gradient(125deg, #0b1f3a, #103988);
+  background: var(--ink);
   color: white;
 }
 #contact p,
@@ -304,6 +300,9 @@ small {
   .cards {
     grid-template-columns: 1fr;
   }
+  .cards {
+    gap: 40px;
+  }
   .block.split {
     gap: 28px;
   }
@@ -312,7 +311,6 @@ small {
   }
   .hero {
     text-align: center;
-    background: linear-gradient(white, #eef5ff);
   }
   .intro {
     padding: 55px 0 0;
@@ -328,7 +326,7 @@ small {
     grid-area: auto;
     width: min(108%, 535px);
     justify-self: center;
-    margin: -8px 0;
+    margin: 0;
   }
   h1 {
     font-size: clamp(2.35rem, 9.95vw, 4rem);
