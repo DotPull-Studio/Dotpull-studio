@@ -24,9 +24,7 @@ export default function Portfolio() {
           <div className="label">DotPull Studio</div>
           <h1>Nos réalisations</h1>
           <p>
-            Découvrez une sélection de nos projets. Nous créons nos propres
-            outils SaaS et réalisons des sites web pour les entreprises et les
-            particuliers.
+            Découvrez nos projets web pour les entreprises et les particuliers.
           </p>
           {groups.length > 1 && (
             <div className={styles.links}>
@@ -41,7 +39,7 @@ export default function Portfolio() {
       </section>
       {groups.map((group) => (
         <section
-          className="wrap block"
+          className={"wrap block " + styles.grid}
           key={group.key}
           id={group.key}
           aria-label={group.title}

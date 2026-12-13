@@ -1,6 +1,23 @@
 .intro {
-  padding-block: clamp(44px, 5vw, 76px);
+  padding-block: clamp(28px, 3vw, 48px);
   text-align: left;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  padding-block: 36px 56px;
+}
+@media (max-width: 1030px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .intro p {

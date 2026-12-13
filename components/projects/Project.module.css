@@ -1,66 +1,71 @@
 .project {
-  display: grid;
-  grid-template-columns: 1.35fr 1fr;
-  align-items: center;
-  gap: clamp(28px, 5vw, 80px);
-}
-.project + .project {
-  margin-top: 72px;
-  border-top: 1px solid var(--line);
-  padding-top: 72px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 3px 9px #17212d0c;
 }
 .visual {
   position: relative;
+  aspect-ratio: 1.55;
   display: flex;
   align-items: center;
-  aspect-ratio: 1.38;
-  background: var(--surface);
-  border-radius: 3px;
-  overflow: hidden;
+  background: linear-gradient(135deg, #f3f5f8, #dce3eb);
 }
 .visual img {
   display: block;
   height: auto;
-  box-shadow: 0 15px 32px #0b1f3a38;
-  border: 3px solid #142440;
-  border-radius: 10px;
+  border: 2px solid #222c38;
+  border-radius: 5px;
+  box-shadow: 0 6px 12px #17212d30;
 }
 .desktop {
-  width: 85%;
+  width: 82%;
   margin-left: 6%;
 }
 .visual .mobile {
   position: absolute;
-  width: 22%;
-  bottom: 7%;
   right: 5%;
+  bottom: 6%;
+  width: 21%;
   border-radius: 12% / 6%;
 }
-.copy h2 {
-  margin: 14px 0;
+.copy {
+  padding: 22px;
 }
-.copy strong {
-  font-weight: 600;
-  display: block;
-  font-size: 1.08rem;
+.copy h2 {
+  font-size: 1.4rem;
+  line-height: 1.22;
 }
 .copy p {
-  margin-top: 16px;
+  margin-top: 10px;
+}
+.copy details {
+  align-self: start;
+  margin: 20px 0 16px;
+}
+.copy summary {
+  color: var(--blue);
 }
 .copy a {
-  width: fit-content;
-  margin-top: 24px;
+  padding: 9px 18px;
 }
-@media (max-width: 900px) {
+@media (min-width: 701px) {
   .project {
-    grid-template-columns: 1fr;
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    row-gap: 0;
   }
   .visual {
-    max-width: 640px;
     width: 100%;
-    margin: auto;
   }
-  .visual img {
-    border-width: 2px;
+  .copy {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .copy a {
+    place-self: start;
   }
 }
