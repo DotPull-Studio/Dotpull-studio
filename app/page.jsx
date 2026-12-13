@@ -24,7 +24,7 @@ export default function Home() {
               <a className="btn" href="/realisations/">
                 Voir nos réalisations
               </a>
-              <a href="#expertises">Nos expertises</a>
+              <a href="#expertises">Voir les expertises</a>
             </div>
           </div>
         </div>

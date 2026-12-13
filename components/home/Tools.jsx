@@ -18,7 +18,10 @@ export default function Tools() {
     <section className={styles.panel} aria-labelledby="outils">
       <div>
         <h3 id="outils">Outils de gestion</h3>
-        <p>Le studio ou ses partenaires ont déjà travaillé avec ces solutions.</p>
+        <p>
+          Selon l’outil et votre projet, nous faisons appel à notre expérience
+          ou à celle de nos partenaires.
+        </p>
       </div>
       <ul>
         {tools.map(({ name, logo, description }) => (

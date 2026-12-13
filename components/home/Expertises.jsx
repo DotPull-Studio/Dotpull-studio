@@ -1,10 +1,10 @@
-import { pages } from "../../content/catalog";
+import { collections, pages } from "../../content/catalog";
 import Tools from "./Tools";
 export default function Expertises() {
   const services = pages.filter((page) => page.category === "services");
   return (
     <section id="expertises" className="wrap">
-      <h2>Nos expertises</h2>
+      <h2>{collections.services.title}</h2>
       <div className="cols">
         <article>
           <svg aria-hidden="true" viewBox="0 0 32 32">
