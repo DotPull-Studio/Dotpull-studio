@@ -24,8 +24,8 @@ export default function Portfolio() {
           <div className="label">DotPull Studio</div>
           <h1>Nos réalisations</h1>
           <p>
-            Nous développons des sites web pour les entreprises et éditons nos
-            propres produits SaaS. Découvrez ici une sélection de nos projets.
+            Découvrez une sélection de nos projets. Nous créons nos propres
+            outils SaaS et réalisons des sites web pour les entreprises.
           </p>
           {groups.length > 1 && (
             <div className={styles.links}>

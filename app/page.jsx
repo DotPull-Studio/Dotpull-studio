@@ -4,8 +4,8 @@ import Guides from "../components/home/Guides";
 import { pageMetadata } from "../lib/seo";
 export const metadata = pageMetadata(
   "/",
-  "Éditeur SaaS, développement web et conseil",
-  "DotPull Studio édite ses propres produits SaaS, développe des sites et applications web sur mesure et conseille les entreprises dans leurs choix techniques.",
+  "Création d’outils SaaS, développement web et conseil",
+  "DotPull Studio crée ses propres outils SaaS et propose aux entreprises du développement web sur mesure et des conseils techniques.",
 );
 export default function Home() {
   return (
@@ -14,11 +14,11 @@ export default function Home() {
         <div className="wrap">
           <div className="intro">
             <strong>DotPull Studio</strong>
-            <h1>Éditeur de logiciels et partenaire web des entreprises</h1>
+            <h1>Création d’outils SaaS, développement web et conseil</h1>
             <p>
-              Nous éditons nos propres logiciels SaaS. Nous accompagnons aussi
-              les entreprises dans leurs choix techniques et le développement de
-              leurs applications web.
+              Nous créons nos propres outils SaaS. Nous développons aussi des
+              sites et des applications web pour les entreprises et les
+              conseillons dans leurs choix techniques.
             </p>
             <div className="links">
               <a className="btn" href="/realisations/">

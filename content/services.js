@@ -3,9 +3,9 @@ export const services = [
     slug: "developpement-web-logiciel",
     shortTitle: "Développement web",
     linkLabel: "Nos services de développement",
-    title: "Développement web et logiciel sur mesure",
+    title: "Développement web sur mesure",
     description:
-      "Applications web, espaces clients et logiciels métier pour les entreprises. Découvrez comment DotPull Studio relie vos outils et simplifie les tâches récurrentes.",
+      "Sites web, espaces clients et applications web sur mesure pour les entreprises. Découvrez comment DotPull Studio relie vos outils et simplifie les tâches récurrentes.",
     summary:
       "Nous réalisons des sites web, des espaces clients et des applications métier qui s’intègrent aux outils de votre entreprise.",
     intro:
@@ -19,7 +19,7 @@ export const services = [
         ],
       },
       {
-        title: "Un logiciel métier pour coordonner vos équipes",
+        title: "Une application web pour coordonner vos équipes",
         paragraphs: [
           "Quand plusieurs personnes modifient un même tableur, il devient difficile de savoir qui doit agir. Une application interne peut attribuer chaque demande, conserver les décisions et signaler les dossiers en attente.",
           "Pour un service d’intervention, par exemple, le bureau planifie la visite, le technicien consulte son planning sur mobile et l’équipe administrative récupère le compte rendu pour préparer la facture.",
@@ -42,7 +42,7 @@ export const services = [
     description:
       "Comparez vos options avant d’investir dans un logiciel. DotPull Studio accompagne les entreprises dans le choix de leurs outils et le cadrage de leurs projets.",
     summary:
-      "Nous étudions vos usages et vos contraintes pour vous aider à choisir un logiciel, à faire évoluer vos outils ou à préparer un projet.",
+      "Nous étudions vos usages et vos contraintes pour vous aider à choisir vos outils, à les faire évoluer ou à préparer un projet web.",
     intro:
       "Votre logiciel atteint ses limites et votre équipe hésite entre plusieurs solutions ? Nous vous aidons à comprendre ce qui bloque et à chiffrer les conséquences de chaque choix.",
     sections: [

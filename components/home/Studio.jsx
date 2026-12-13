@@ -5,9 +5,9 @@ export default function Studio() {
         <div>
           <h2>Le studio</h2>
           <p>
-            En tant qu’éditeur de produits SaaS, nous partons d’un problème
-            précis rencontré par des utilisateurs pour concevoir et développer
-            nos propres solutions en interne.
+            Chaque outil SaaS du studio part d’un problème concret. Nous
+            étudions comment les utilisateurs s’y prennent aujourd’hui pour
+            identifier les étapes que notre outil peut simplifier.
           </p>
           <p>
             Côté conseil et développement web, nous aidons les entreprises à

@@ -10,10 +10,10 @@ export default function Expertises() {
             <rect x="3" y="5" width="26" height="22" rx="2" />
             <path d="M3 11H29M12 11V27M7 8H8M10 8H11M16 16H24M16 20H21" />
           </svg>
-          <h3>Édition de logiciels SaaS</h3>
+          <h3>Outils SaaS</h3>
           <p>
-            Nous concevons et développons en interne nos propres logiciels en
-            ligne. Chaque produit répond à un besoin précis de ses utilisateurs.
+            Nous concevons et développons nos outils SaaS en interne. Chacun
+            répond à un besoin précis de ses utilisateurs.
           </p>
           <a href="#studio">Découvrir le studio</a>
         </article>

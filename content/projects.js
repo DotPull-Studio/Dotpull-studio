@@ -1,4 +1,4 @@
-export const categories = { web: "Sites web", saas: "Produits SaaS" };
+export const categories = { web: "Sites web", saas: "Outils SaaS" };
 
 export const projects = [
   {
