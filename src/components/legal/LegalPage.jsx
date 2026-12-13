@@ -1,4 +1,3 @@
-import { legalDraft } from "@/config/company";
 import styles from "./LegalPage.module.css";
 
 export function Field({ value }) {
@@ -17,15 +16,7 @@ export default function LegalPage({ title, children }) {
         </div>
       </div>
       <div className="wrap block">
-        <article className={styles.document}>
-          {legalDraft && (
-            <p className={styles.notice}>
-              Version de travail. Les informations surlignées restent à
-              confirmer avant l’ouverture au public.
-            </p>
-          )}
-          {children}
-        </article>
+        <article className={styles.document}>{children}</article>
       </div>
     </>
   );
