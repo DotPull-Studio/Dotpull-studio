@@ -5,9 +5,10 @@
   --blue: #065bb8;
   --ink: #17212d;
   --line: #d9e0e7;
-  --surface: #e6f1fc;
+  --surface: #fff;
 }
 body {
+  background: var(--surface);
   margin: 0;
   color: var(--ink);
   font:
@@ -178,7 +179,7 @@ h3 {
   margin-top: auto;
 }
 #studio {
-  background: #f4f6f8;
+  background: var(--surface);
 }
 #studio p {
   max-width: 74ch;
