@@ -4,8 +4,8 @@ import Collection from "../components/home/Collection";
 import { pageMetadata } from "../lib/seo";
 export const metadata = pageMetadata(
   "/",
-  "Développement web et conseil aux entreprises",
-  "DotPull Studio accompagne les entreprises dans leurs choix techniques et développe des sites web et des logiciels métier. Découvrez nos services et nos guides.",
+  "Éditeur SaaS, développement web et conseil",
+  "DotPull Studio édite ses propres produits SaaS, développe des sites et applications web sur mesure et conseille les entreprises dans leurs choix techniques.",
 );
 export default function Home() {
   return (
@@ -15,15 +15,16 @@ export default function Home() {
           <div className="intro">
             <div className="label">DotPull Studio</div>
             <h1>
-              Studio de
+              Édition SaaS,
               <br />
               développement
               <br />
-              <span>web & logiciel.</span>
+              <span>web & conseil.</span>
             </h1>
             <p>
-              Nous accompagnons les entreprises dans leurs choix techniques et
-              développons leurs sites web et logiciels sur mesure.
+              Nous éditons nos propres produits SaaS. Pour les entreprises, nous
+              développons des sites et applications web sur mesure et les
+              conseillons dans leurs choix techniques.
             </p>
             <div className="actions">
               <a className="btn" href="#contact">

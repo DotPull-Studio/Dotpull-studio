@@ -8,13 +8,14 @@ export default function Studio() {
             DotPull Studio<span>.</span>
           </h2>
           <p>
-            Nous accompagnons les entreprises dans leurs choix techniques et
-            dans la réalisation de leurs projets web et logiciels.
+            En tant qu’éditeur de produits SaaS, nous partons d’un problème
+            précis rencontré par des utilisateurs pour concevoir et développer
+            nos propres solutions en interne.
           </p>
           <p>
-            Nous sommes aussi développeurs de logiciels SaaS. Nous concevons nos
-            propres produits en interne, chacun pour répondre à un besoin
-            précis.
+            Côté conseil et développement web, nous aidons les entreprises à
+            choisir leurs outils, à définir leurs priorités et à créer les
+            applications dont leurs équipes ont besoin.
           </p>
         </div>
         <div id="approche">
