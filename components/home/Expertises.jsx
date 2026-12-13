@@ -1,4 +1,5 @@
 import { pages } from "../../content/catalog";
+import Tools from "./Tools";
 export default function Expertises() {
   const services = pages.filter((page) => page.category === "services");
   return (
@@ -32,6 +33,7 @@ export default function Expertises() {
           </article>
         ))}
       </div>
+      <Tools />
     </section>
   );
 }
