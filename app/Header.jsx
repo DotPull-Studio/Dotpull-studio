@@ -16,8 +16,7 @@ export default function Header() {
     >
       <div className="wrap bar">
         <a className="brand" href="#haut">
-          <img src="/logo.png" alt="" />
-          DotPull Studio
+          <img src="/logo.png" alt="DotPull Studio" />
         </a>
         <nav id="nav" className={open ? "visible" : ""}>
           <a href="#expertises">Expertises</a>

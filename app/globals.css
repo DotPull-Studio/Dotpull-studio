@@ -49,12 +49,6 @@ nav,
   justify-content: space-between;
   height: 86px;
 }
-.brand {
-  font-size: 1.42rem;
-  font-weight: 750;
-  letter-spacing: -0.05em;
-  gap: 6px;
-}
 .brand img {
   width: 50px;
   margin-left: -6px;
@@ -337,10 +331,6 @@ small {
   }
 }
 @media (max-width: 540px) {
-  .brand {
-    font-size: 1.09rem;
-    gap: 2px;
-  }
   .brand img {
     width: 39px;
   }
