@@ -18,7 +18,7 @@ export default function Tools() {
     <section className={styles.panel} aria-labelledby="outils">
       <div>
         <h3 id="outils">Outils de gestion</h3>
-        <p>Le studio et ses partenaires travaillent avec Odoo et Salesforce.</p>
+        <p>Le studio et ses partenaires travaillent aussi avec Odoo et Salesforce.</p>
       </div>
       <ul>
         {tools.map(({ name, logo, description }) => (
