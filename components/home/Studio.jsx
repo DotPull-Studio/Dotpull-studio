@@ -8,9 +8,13 @@ export default function Studio() {
             DotPull Studio<span>.</span>
           </h2>
           <p>
-            Nous réunissons conseil et développement au sein d’un même studio.
-            Vous pouvez nous confier une question technique précise ou la
-            réalisation complète d’un produit.
+            Nous accompagnons les entreprises dans leurs choix techniques et
+            dans la réalisation de leurs projets web et logiciels.
+          </p>
+          <p>
+            Nous sommes aussi développeurs de logiciels SaaS. Nous concevons nos
+            propres produits en interne, chacun pour répondre à un besoin
+            précis.
           </p>
         </div>
         <div id="approche">

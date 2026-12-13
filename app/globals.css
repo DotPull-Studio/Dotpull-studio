@@ -163,18 +163,20 @@ h2 {
 }
 .cards {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 22px;
   margin-top: 38px;
-  align-items: start;
 }
-article {
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   padding: clamp(22px, 2.2vw, 36px);
   border: 1px solid var(--line);
   border-radius: 18px;
   box-shadow: 0 6px 22px #14357608;
 }
-article svg {
+.card svg {
   width: 56px;
   padding: 12px;
   stroke: var(--blue);
@@ -209,7 +211,9 @@ summary:after {
 [open] > summary:after {
   content: "−";
 }
-article summary {
+.card a {
+  margin-top: auto;
+  font-weight: 600;
   color: var(--blue);
 }
 .soft {

@@ -15,15 +15,15 @@ export default function Header() {
       }}
     >
       <div className="wrap bar">
-        <a className="brand" href="#haut">
+        <a className="brand" href="/">
           <img src="/logo.png" alt="DotPull Studio" />
         </a>
         <nav id="nav" className={open ? "visible" : ""}>
-          <a href="#expertises">Expertises</a>
-          <a href="#studio">Le studio</a>
-          <a href="#approche">Notre approche</a>
+          <a href="/#expertises">Expertises</a>
+          <a href="/#studio">Le studio</a>
+          <a href="/#guides">Guides pratiques</a>
         </nav>
-        <a className="btn" href="#contact">
+        <a className="btn" href="/#contact">
           Nous contacter
         </a>
         <button
@@ -39,4 +39,3 @@ export default function Header() {
     </header>
   );
 }
-

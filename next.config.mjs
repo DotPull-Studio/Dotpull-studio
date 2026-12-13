@@ -1,1 +1,1 @@
-export default { output: "export", devIndicators: false };
+export default { trailingSlash: true, output: "export", devIndicators: false };

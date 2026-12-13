@@ -1,16 +1,22 @@
-﻿import "@fontsource-variable/inter/index.css";
+import "@fontsource-variable/inter/index.css";
 import "./globals.css";
-export const metadata = {
-  title: "DotPull Studio — Développement web, logiciel et SaaS",
-  description:
-    "DotPull Studio conçoit des produits SaaS, développe des applications web et des logiciels sur mesure et vous conseille dans vos choix techniques.",
-  icons: { icon: "/logo.png" },
-};
+import Header from "../components/layout/Header";
+import Contact from "../components/contact/Contact";
+import { siteUrl } from "../lib/seo";
+export const metadata = { metadataBase: siteUrl, icons: { icon: "/logo.png" } };
 export default function Layout({ children }) {
   return (
     <html lang="fr">
-      <body id="haut">{children}</body>
+      <body id="haut">
+        <Header />
+        <main>
+          {children}
+          <Contact />
+        </main>
+        <footer className="wrap bar">
+          © DotPull Studio<a href="#haut">Haut de page</a>
+        </footer>
+      </body>
     </html>
   );
 }
-
