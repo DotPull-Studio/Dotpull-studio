@@ -14,8 +14,8 @@
   display: flex;
   align-items: center;
   aspect-ratio: 1.38;
-  background: linear-gradient(145deg, #edf5ff, #c4d9ff 72%, #95b9fc);
-  border-radius: 22px;
+  background: var(--surface);
+  border-radius: 3px;
   overflow: hidden;
 }
 .visual img {
@@ -38,12 +38,14 @@
 }
 .copy h2 {
   margin: 14px 0;
-  font-size: clamp(2rem, 3.8vw, 3.6rem);
 }
 .copy strong {
   font-weight: 600;
   display: block;
   font-size: 1.08rem;
+}
+.copy p {
+  margin-top: 16px;
 }
 .copy a {
   width: fit-content;

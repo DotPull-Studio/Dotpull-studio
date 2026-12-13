@@ -25,10 +25,7 @@ export default function Project({ project }) {
         <div className="label">
           {project.category === "saas" ? "SaaS du studio" : "Site web"}
         </div>
-        <h2>
-          {project.name}
-          <span>.</span>
-        </h2>
+        <h2>{project.name}</h2>
         <strong>{project.subtitle}</strong>
         <p>{project.description}</p>
         {project.detail && <p>{project.detail}</p>}

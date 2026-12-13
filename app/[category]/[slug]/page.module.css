@@ -3,7 +3,6 @@
   text-align: left;
 }
 .heading h1 {
-  font-size: clamp(2.2rem, 4.6vw, 4rem);
   max-width: 24ch;
   overflow-wrap: anywhere;
 }
@@ -23,6 +22,7 @@
   line-height: 1.2;
 }
 .body p {
+  margin-top: 16px;
   font-size: 1.1rem;
   line-height: 1.8;
 }

@@ -22,9 +22,7 @@ export default function Portfolio() {
       <section className="hero">
         <div className={"wrap " + styles.intro}>
           <div className="label">DotPull Studio</div>
-          <h1>
-            Nos réalisations<span>.</span>
-          </h1>
+          <h1>Nos réalisations</h1>
           <p>
             Nous développons des sites web pour les entreprises et éditons nos
             propres produits SaaS. Découvrez ici une sélection de nos projets.

@@ -1,4 +1,3 @@
-import "@fontsource-variable/inter/index.css";
 import "./globals.css";
 import Header from "../components/layout/Header";
 import Contact from "../components/contact/Contact";

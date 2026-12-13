@@ -1,6 +1,6 @@
 import Studio from "../components/home/Studio";
-import Illustration from "../components/home/Illustration";
-import Collection from "../components/home/Collection";
+import Expertises from "../components/home/Expertises";
+import Guides from "../components/home/Guides";
 import { pageMetadata } from "../lib/seo";
 export const metadata = pageMetadata(
   "/",
@@ -10,41 +10,35 @@ export const metadata = pageMetadata(
 export default function Home() {
   return (
     <>
-      <section className="hero">
-        <div className="wrap split">
+      <section className="banner">
+        <div className="wrap">
           <div className="intro">
-            <div className="label">DotPull Studio</div>
-            <h1>
-              Édition SaaS,
-              <br />
-              développement
-              <br />
-              <span>web & conseil.</span>
-            </h1>
+            <strong>DotPull Studio</strong>
+            <h1>Éditeur de logiciels et partenaire web des entreprises</h1>
             <p>
-              Nous éditons nos propres logiciels SaaS. Nous aidons aussi les
-              entreprises à choisir leurs outils et à créer leurs sites et
-              applications web.
+              Nous éditons nos propres logiciels SaaS. Nous accompagnons aussi
+              les entreprises dans leurs choix techniques et le développement de
+              leurs applications web.
             </p>
-            <div className="actions">
+            <div className="links">
               <a className="btn" href="/realisations/">
-                Nos réalisations
+                Voir nos réalisations
               </a>
-              <a className="btn outline" href="#expertises">
-                Nos expertises
-              </a>
+              <a href="#expertises">Nos expertises</a>
             </div>
           </div>
-          <Illustration />
         </div>
+        <img
+          src="/bureau.webp"
+          fetchPriority="high"
+          alt=""
+          width="1536"
+          height="1024"
+        />
       </section>
-      <div className="soft">
-        <Collection category="services" />
-      </div>
+      <Expertises />
       <Studio />
-      <div className="soft">
-        <Collection category="guides" />
-      </div>
+      <Guides />
     </>
   );
 }

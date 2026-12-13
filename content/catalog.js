@@ -4,7 +4,7 @@ import { guides } from "./guides";
 export const collections = {
   services: {
     id: "expertises",
-    title: "Nos services aux entreprises",
+    title: "Nos expertises",
     items: services,
   },
   guides: { id: "guides", title: "Guides pratiques", items: guides },

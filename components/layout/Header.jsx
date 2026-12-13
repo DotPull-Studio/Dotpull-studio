@@ -19,8 +19,8 @@ export default function Header() {
           <img src="/logo.png" alt="DotPull Studio" />
         </a>
         <nav id="nav" className={open ? "visible" : ""}>
+          <a href="/#expertises">Nos expertises</a>
           <a href="/realisations/">Réalisations</a>
-          <a href="/#expertises">Expertises</a>
           <a href="/#studio">Le studio</a>
           <a href="/#guides">Guides pratiques</a>
         </nav>
@@ -29,12 +29,12 @@ export default function Header() {
         </a>
         <button
           id="menu"
-          aria-label="Menu"
+          aria-label={open ? "Fermer le menu" : "Menu"}
           aria-expanded={open}
           onClick={() => setOpen(!open)}
           aria-controls="nav"
         >
-          {open ? "×" : "☰"}
+          {open ? "Fermer" : "Menu"}
         </button>
       </div>
     </header>

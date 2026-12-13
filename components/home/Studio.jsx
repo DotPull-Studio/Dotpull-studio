@@ -3,10 +3,7 @@ export default function Studio() {
     <section id="studio">
       <div className="wrap split block">
         <div>
-          <div className="label">Le studio</div>
-          <h2>
-            DotPull Studio<span>.</span>
-          </h2>
+          <h2>Le studio</h2>
           <p>
             En tant qu’éditeur de produits SaaS, nous partons d’un problème
             précis rencontré par des utilisateurs pour concevoir et développer
@@ -17,6 +14,9 @@ export default function Studio() {
             choisir leurs outils, à définir leurs priorités et à créer les
             applications dont leurs équipes ont besoin.
           </p>
+          <a className="btn" href="#contact">
+            Parler de votre projet
+          </a>
         </div>
         <div id="approche">
           <h3>Notre approche</h3>
