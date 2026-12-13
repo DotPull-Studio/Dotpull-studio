@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 export const metadata = pageMetadata(
   "/realisations/",
   "Nos réalisations web et SaaS",
-  "Découvrez les réalisations de DotPull Studio, dont le site du restaurant Neptune à Biscarrosse Plage, en version ordinateur et mobile.",
+  "Découvrez les sites réalisés par DotPull Studio pour Neptune, Jean-Pierre Bost Photographie et Romain Hernandez, sur ordinateur et mobile.",
 );
 
 export default function Portfolio() {
