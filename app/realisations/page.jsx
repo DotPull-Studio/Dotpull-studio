@@ -25,7 +25,8 @@ export default function Portfolio() {
           <h1>Nos réalisations</h1>
           <p>
             Découvrez une sélection de nos projets. Nous créons nos propres
-            outils SaaS et réalisons des sites web pour les entreprises.
+            outils SaaS et réalisons des sites web pour les entreprises et les
+            particuliers.
           </p>
           {groups.length > 1 && (
             <div className={styles.links}>

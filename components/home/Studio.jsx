@@ -10,9 +10,9 @@ export default function Studio() {
             identifier les étapes que notre outil peut simplifier.
           </p>
           <p>
-            Côté conseil et développement web, nous aidons les entreprises à
-            choisir leurs outils, à définir leurs priorités et à créer les
-            applications dont leurs équipes ont besoin.
+            Nous accompagnons les entreprises et les particuliers dans leurs
+            projets web, du choix des outils à la mise en ligne d’un site
+            personnel ou d’une application métier.
           </p>
           <a className="btn" href="#contact">
             Parler de votre projet

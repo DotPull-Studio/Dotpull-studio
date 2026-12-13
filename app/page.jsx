@@ -5,7 +5,7 @@ import { pageMetadata } from "../lib/seo";
 export const metadata = pageMetadata(
   "/",
   "Création d’outils SaaS, développement web et conseil",
-  "DotPull Studio crée ses propres outils SaaS et propose aux entreprises du développement web sur mesure et des conseils techniques.",
+  "DotPull Studio crée ses propres outils SaaS et propose du développement web sur mesure et des conseils techniques aux entreprises et aux particuliers.",
 );
 export default function Home() {
   return (
@@ -16,9 +16,9 @@ export default function Home() {
             <strong>DotPull Studio</strong>
             <h1>Création d’outils SaaS, développement web et conseil</h1>
             <p>
-              Nous créons nos propres outils SaaS. Nous développons aussi des
-              sites et des applications web pour les entreprises et les
-              conseillons dans leurs choix techniques.
+              Nous créons nos propres outils SaaS. Nous proposons aussi du
+              développement web sur mesure et des conseils techniques aux
+              entreprises et aux particuliers.
             </p>
             <div className="links">
               <a className="btn" href="/realisations/">

@@ -5,12 +5,18 @@ export const services = [
     linkLabel: "Nos services de développement",
     title: "Développement web sur mesure",
     description:
-      "Sites web, espaces clients et applications web sur mesure pour les entreprises. Découvrez comment DotPull Studio relie vos outils et simplifie les tâches récurrentes.",
+      "DotPull Studio crée des sites et applications web sur mesure pour les entreprises et les particuliers, du portfolio personnel à l’espace client.",
     summary:
-      "Nous réalisons des sites web, des espaces clients et des applications métier qui s’intègrent aux outils de votre entreprise.",
+      "Nous réalisons des portfolios personnels, des sites vitrines, des espaces clients et des applications web sur mesure.",
     intro:
-      "Un client souhaite suivre sa commande, un commercial attend une validation, un technicien cherche l’historique d’une intervention. Nous développons les interfaces qui leur donnent accès à la bonne information.",
+      "Vous souhaitez partager vos créations ou permettre à vos clients de suivre leurs commandes ? Nous créons des sites et des applications web pour les particuliers et les entreprises.",
     sections: [
+      {
+        title: "Un site personnel pour présenter vos créations",
+        paragraphs: [
+          "Pour un portfolio photo, par exemple, nous pouvons organiser vos images par série et prévoir une galerie adaptée au téléphone. Si vous publiez régulièrement, nous pouvons aussi vous permettre d’ajouter des photos et de modifier les légendes vous-même.",
+        ],
+      },
       {
         title: "Un site web ou un espace client ?",
         paragraphs: [
@@ -40,12 +46,18 @@ export const services = [
     linkLabel: "Notre accompagnement",
     title: "Conseil et accompagnement technique",
     description:
-      "Comparez vos options avant d’investir dans un logiciel. DotPull Studio accompagne les entreprises dans le choix de leurs outils et le cadrage de leurs projets.",
+      "DotPull Studio conseille les entreprises et les particuliers dans le choix de leurs outils et la préparation de leurs projets web.",
     summary:
       "Nous étudions vos usages et vos contraintes pour vous aider à choisir vos outils, à les faire évoluer ou à préparer un projet web.",
     intro:
-      "Votre logiciel atteint ses limites et votre équipe hésite entre plusieurs solutions ? Nous vous aidons à comprendre ce qui bloque et à chiffrer les conséquences de chaque choix.",
+      "Vous hésitez entre plusieurs solutions pour votre projet personnel ou votre entreprise ? Nous vous aidons à comparer leur coût, leur facilité d’utilisation et le temps nécessaire pour les entretenir.",
     sections: [
+      {
+        title: "Choisir un outil pour votre site personnel",
+        paragraphs: [
+          "Si vous voulez publier vos récits de voyage, commencez par essayer de préparer un article depuis votre téléphone. Pouvez-vous ajouter des photos, enregistrer un brouillon et le partager avec vos proches ? Nous vous aidons à comparer les outils sur ces usages et à vérifier ce que couvrent les abonnements.",
+        ],
+      },
       {
         title: "Identifier le vrai point de blocage",
         paragraphs: [
