@@ -5,10 +5,10 @@
   --blue: #065bb8;
   --ink: #17212d;
   --line: #d9e0e7;
-  --surface: #fff;
+  --surface: #f3f3f3;
 }
 body {
-  background: var(--surface);
+  background: #fff;
   margin: 0;
   color: var(--ink);
   font:
