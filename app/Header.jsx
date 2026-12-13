@@ -1,0 +1,43 @@
+﻿"use client";
+import { useState } from "react";
+export default function Header() {
+  const [open, setOpen] = useState(false);
+  return (
+    <header
+      onKeyDown={(e) => {
+        if (e.key === "Escape") setOpen(false);
+      }}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
+      }}
+      onClick={(e) => {
+        if (e.target.closest("a")) setOpen(false);
+      }}
+    >
+      <div className="wrap bar">
+        <a className="brand" href="#haut">
+          <img src="/logo.png" alt="" />
+          DotPull Studio
+        </a>
+        <nav id="nav" className={open ? "visible" : ""}>
+          <a href="#expertises">Expertises</a>
+          <a href="#studio">Le studio</a>
+          <a href="#approche">Notre approche</a>
+        </nav>
+        <a className="btn" href="#contact">
+          Nous contacter
+        </a>
+        <button
+          id="menu"
+          aria-label="Menu"
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
+          aria-controls="nav"
+        >
+          {open ? "×" : "☰"}
+        </button>
+      </div>
+    </header>
+  );
+}
+
