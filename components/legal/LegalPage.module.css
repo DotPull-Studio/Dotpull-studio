@@ -1,0 +1,54 @@
+.document {
+  max-width: 76ch;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.document h2 {
+  margin: 36px 0 16px;
+  font-size: clamp(1.45rem, 3vw, 1.8rem);
+  scroll-margin-top: 24px;
+}
+.document p + p {
+  margin-top: 14px;
+}
+.document a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.document dl {
+  display: grid;
+  grid-template-columns: minmax(155px, 34%) 1fr;
+}
+.document dt,
+.document dd {
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.document dt {
+  font-weight: 600;
+  padding-right: 14px;
+}
+.notice {
+  padding: 14px 18px;
+  background: #fff7e2;
+  border-left: 3px solid #976006;
+}
+.document mark {
+  color: #624408;
+  background: #fff0c4;
+  padding: 0 4px;
+}
+@media (max-width: 560px) {
+  .document dl {
+    display: block;
+  }
+  .document dt {
+    border: 0;
+    padding-bottom: 0;
+  }
+  .document dd {
+    padding-top: 2px;
+  }
+}

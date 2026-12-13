@@ -1,0 +1,47 @@
+.band {
+  background: var(--surface);
+}
+.inner {
+  display: grid;
+  grid-template-columns: minmax(150px, 26%) 1fr;
+  gap: 6%;
+  align-items: center;
+  padding-block: var(--section-space);
+}
+.inner img {
+  width: min(85%, 192px);
+  height: auto;
+  justify-self: center;
+}
+.inner h2 {
+  font-size: clamp(1.55rem, 2.1vw, 2rem);
+}
+.inner p {
+  max-width: 70ch;
+  margin: 16px 0;
+  font-size: 1.1rem;
+}
+.inner strong {
+  font-weight: 600;
+  color: #445469;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.inner strong:before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #a2680a;
+}
+@media (max-width: 700px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .inner img {
+    width: 128px;
+    justify-self: start;
+  }
+}

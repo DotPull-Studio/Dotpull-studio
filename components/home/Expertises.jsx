@@ -13,10 +13,10 @@ export default function Expertises() {
           </svg>
           <h3>Outils SaaS</h3>
           <p>
-            Nous concevons et développons nos outils SaaS en interne. Chacun
-            répond à un besoin précis de ses utilisateurs.
+            Nous créons nos propres outils en ligne. Pour chaque produit, nous
+            identifions une tâche récurrente et cherchons comment la simplifier.
           </p>
-          <a href="#studio">Découvrir le studio</a>
+          <a href="#lola">Découvrir Lola</a>
         </article>
         {services.map((service) => (
           <article key={service.path}>

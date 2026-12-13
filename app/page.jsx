@@ -1,6 +1,8 @@
 import Studio from "../components/home/Studio";
+import FeaturedProjects from "../components/home/FeaturedProjects";
 import Expertises from "../components/home/Expertises";
 import Guides from "../components/home/Guides";
+import Lola from "../components/projects/Lola";
 import { pageMetadata } from "../lib/seo";
 export const metadata = pageMetadata(
   "/",
@@ -14,17 +16,17 @@ export default function Home() {
         <div className="wrap">
           <div className="intro">
             <strong>DotPull Studio</strong>
-            <h1>Création d’outils SaaS, développement web et conseil</h1>
+            <h1>Sites et applications web sur mesure</h1>
             <p>
-              Nous créons nos propres outils SaaS. Nous proposons aussi du
-              développement web sur mesure et des conseils techniques aux
-              entreprises et aux particuliers.
+              Du portfolio au site de réservation, nous concevons des sites
+              pour les entreprises et les particuliers. Nous vous conseillons
+              sur le choix de vos outils et éditons nos propres solutions SaaS.
             </p>
             <div className="links">
-              <a className="btn" href="/realisations/">
-                Voir nos réalisations
+              <a className="btn" href="#contact">
+                Parler de votre projet
               </a>
-              <a href="#expertises">Voir les expertises</a>
+              <a href="#realisations">Voir nos réalisations</a>
             </div>
           </div>
         </div>
@@ -36,6 +38,8 @@ export default function Home() {
           height="1024"
         />
       </section>
+      <FeaturedProjects />
+      <Lola />
       <Expertises />
       <Studio />
       <Guides />

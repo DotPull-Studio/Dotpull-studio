@@ -1,8 +1,12 @@
 ﻿"use client";
-import { useState } from "react";
-const address = "contact@dotpull.example";
-export default function ContactForm() {
+import { useEffect, useState } from "react";
+import { company } from "../../config/company";
+const address = company.email || "contact@dotpull.example";
+export default function ContactForm({ need }) {
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
   const [prepared, setPrepared] = useState(false);
+  useEffect(() => setPrepared(false), [need]);
   function prepareEmail(e) {
     e.preventDefault();
     const data = new FormData(e.currentTarget);
@@ -16,16 +20,30 @@ export default function ContactForm() {
     location.href =
       "mailto:" +
       address +
-      "?subject=Demande%20de%20projet&body=" +
+      "?subject=" +
+      encodeURIComponent(need?.title || "Demande de projet") +
+      "&body=" +
       encodeURIComponent(body);
   }
   return (
-    <form onSubmit={prepareEmail}>
+    <form
+      onSubmit={prepareEmail}
+      method="post"
+      aria-describedby="contact-info"
+      onChange={() => setPrepared(false)}
+    >
+      {!company.email && (
+        <p className="demo">
+          <strong>Formulaire de démonstration.</strong> Utilisez des données
+          fictives. Le brouillon est destiné à une adresse de test. Ne l’envoyez
+          pas.
+        </p>
+      )}
       <label>
         Votre nom
         <input
           name="nom"
-          autoComplete="name"
+          autoComplete={company.email ? "name" : "off"}
           required
           maxLength="80"
           pattern=".*\S.*"
@@ -36,20 +54,49 @@ export default function ContactForm() {
         <input
           name="email"
           type="email"
-          autoComplete="email"
+          autoComplete={company.email ? "email" : "off"}
           required
           maxLength="150"
         />
       </label>
       <label>
-        Votre projet
-        <textarea name="projet" rows="4" required maxLength="1000"></textarea>
+        {need?.title || "Votre projet"}
+        <textarea
+          name="projet"
+          rows="5"
+          required
+          maxLength="1000"
+          onInput={(e) =>
+            e.currentTarget.setCustomValidity(
+              e.currentTarget.value.trim()
+                ? ""
+                : "Décrivez votre projet en quelques mots.",
+            )
+          }
+          placeholder={
+            need?.example ||
+            "Que souhaitez-vous créer ou améliorer, et pour qui ?"
+          }
+        />
       </label>
-      <button className="btn">Préparer l’e-mail</button>
+      <small id="contact-info">
+        Tous les champs sont requis pour créer un brouillon dans votre
+        messagerie. Si vous l’envoyez, DotPull Studio utilise vos coordonnées et
+        votre message pour répondre à votre demande.{" "}
+        <a href="/confidentialite/#contact-donnees">
+          Données personnelles et droits
+        </a>
+      </small>
+      <button className="btn" disabled={!ready}>
+        Préparer l’e-mail
+      </button>
+      <noscript>Activez JavaScript pour préparer le brouillon.</noscript>
       <small role="status">
         {prepared
-          ? "Adresse fictive de test — " + address
-          : "Votre messagerie s’ouvrira avec un brouillon. Adresse de démonstration uniquement."}
+          ? (company.email
+              ? "Destinataire du brouillon — "
+              : "Adresse fictive de test — ") + address
+          : ""}
       </small>
     </form>
   );

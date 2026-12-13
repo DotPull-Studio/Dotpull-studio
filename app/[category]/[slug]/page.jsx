@@ -24,10 +24,11 @@ export async function generateMetadata({ params }) {
 export default async function Detail({ params }) {
   const page = await getPage(params);
   const collection = collections[page.category];
+  const alignment = page.category === "guides" ? styles.guide : "";
   return (
     <>
       <div className="hero">
-        <div className={"wrap block " + styles.heading}>
+        <div className={`wrap block ${styles.heading} ${alignment}`}>
           <a href={"/#" + collection.id} className="label">
             {collection.title}
           </a>
@@ -38,7 +39,7 @@ export default async function Detail({ params }) {
           </a>
         </div>
       </div>
-      <article className={"wrap block " + styles.body}>
+      <article className={`wrap block ${styles.body} ${alignment}`}>
         {page.sections.map(({ title, paragraphs }) => (
           <section key={title}>
             <h2>{title}</h2>

@@ -1,4 +1,6 @@
+import grid from "../../components/projects/ProjectGrid.module.css";
 import Project from "../../components/projects/Project";
+import Lola from "../../components/projects/Lola";
 import { categories, projects } from "../../content/projects";
 import { pageMetadata } from "../../lib/seo";
 import styles from "./page.module.css";
@@ -6,7 +8,7 @@ import styles from "./page.module.css";
 export const metadata = pageMetadata(
   "/realisations/",
   "Nos réalisations web et SaaS",
-  "Découvrez les sites réalisés par DotPull Studio pour Neptune, Jean-Pierre Bost Photographie et Romain Hernandez, sur ordinateur et mobile.",
+  "Découvrez trois études de cas web et Lola, l’outil SaaS développé par DotPull Studio pour la recherche d’emploi.",
 );
 
 export default function Portfolio() {
@@ -24,7 +26,8 @@ export default function Portfolio() {
           <div className="label">DotPull Studio</div>
           <h1>Nos réalisations</h1>
           <p>
-            Découvrez nos projets web pour les entreprises et les particuliers.
+            Découvrez nos choix de conception à travers trois projets web et
+            notre outil SaaS, Lola.
           </p>
           {groups.length > 1 && (
             <div className={styles.links}>
@@ -39,7 +42,7 @@ export default function Portfolio() {
       </section>
       {groups.map((group) => (
         <section
-          className={"wrap block " + styles.grid}
+          className={"wrap block " + grid.grid}
           key={group.key}
           id={group.key}
           aria-label={group.title}
@@ -49,6 +52,7 @@ export default function Portfolio() {
           ))}
         </section>
       ))}
+      <Lola />
     </>
   );
 }

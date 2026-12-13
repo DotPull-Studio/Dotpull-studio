@@ -38,6 +38,12 @@ export const services = [
           "Avant la mise en service, nous testons aussi les exceptions avec vos équipes. Que voit le client si le transporteur ne répond plus ? Qui peut corriger une erreur ? Ces réponses font partie du fonctionnement à prévoir dès la conception.",
         ],
       },
+      {
+        title: "Quels outils utilisons-nous pour développer votre site ?",
+        paragraphs: [
+          "Nous utilisons notamment React, Next.js et TypeScript pour les interfaces, ainsi que Python et PostgreSQL côté serveur. Si vous avez déjà un site, nous examinons d’abord ce que nous pouvons conserver et ce que votre équipe pourra maintenir.",
+        ],
+      },
     ],
   },
   {

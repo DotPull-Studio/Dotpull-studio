@@ -1,0 +1,75 @@
+.top,
+.context,
+.feature {
+  display: grid;
+  align-items: center;
+  gap: 6%;
+  grid-template-columns: 1fr 1fr;
+}
+.top h1 {
+  overflow-wrap: anywhere;
+}
+.top p,
+.body p {
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+.body p {
+  margin-top: 16px;
+}
+.body h2 {
+  font-size: clamp(1.7rem, 2.4vw, 2.15rem);
+  text-wrap: balance;
+}
+.context {
+  grid-template-columns: 1.5fr 1fr;
+}
+.context aside {
+  padding: 24px 30px;
+  background: var(--surface);
+  border-left: 3px solid var(--blue);
+}
+.context ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  gap: 8px;
+  margin: 16px 0 0;
+}
+.context li {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+}
+.feature,
+.more {
+  border-top: 1px solid var(--line);
+  padding-top: 48px;
+  margin-top: 48px;
+}
+.feature {
+  grid-template-columns: 1.2fr 1fr;
+}
+.feature p + h3 {
+  margin-top: 32px;
+}
+.more a {
+  display: inline-block;
+  margin: 16px 28px 0 0;
+  font-weight: 600;
+  color: var(--blue);
+}
+@media (max-width: 900px) {
+  .top,
+  .context,
+  .feature {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .feature,
+  .more {
+    padding-top: 32px;
+    margin-top: 32px;
+  }
+}

@@ -1,0 +1,28 @@
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}
+.choices h3 {
+  width: 100%;
+  margin-bottom: 6px;
+  font-size: 1.15rem;
+}
+.choices button {
+  padding: 10px 14px;
+  border: 1px solid #b6c3d1;
+  border-radius: 3px;
+  background: white;
+  color: var(--ink);
+  text-align: left;
+}
+.choices button:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+.choices button[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: white;
+}
