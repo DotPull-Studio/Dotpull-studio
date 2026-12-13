@@ -24,6 +24,12 @@ Ajoutez un objet dans `content/guides.js` ou `content/services.js` en reprenant 
 
 Les produits SaaS sont développés en interne. Leur présentation se trouve dans `components/home/Studio.jsx`.
 
+## Ajouter une réalisation
+
+Dupliquez la fiche Neptune dans `content/projects.js`. Choisissez un slug unique et la catégorie `web` ou `saas`. Placez les captures dans `public/realisations/<slug>/` et indiquez leurs chemins à partir de `/realisations/`. La capture mobile et le paragraphe complémentaire sont facultatifs.
+
+La première fiche apparaît à la une sur l’accueil. Les catégories vides restent masquées. Les liens de navigation entre catégories apparaissent dès que les deux contiennent des projets.
+
 ## Mise en ligne
 
 Définissez `SITE_URL` avec l’origine HTTPS du domaine public avant la compilation. Par défaut, les URL canoniques et le sitemap utilisent le domaine de prévisualisation. Vérifiez `out/sitemap.xml` après compilation.

@@ -1,4 +1,6 @@
 import Studio from "../components/home/Studio";
+import Project from "../components/projects/Project";
+import { projects } from "../content/projects";
 import Illustration from "../components/home/Illustration";
 import Collection from "../components/home/Collection";
 import { pageMetadata } from "../lib/seo";
@@ -27,8 +29,8 @@ export default function Home() {
               conseillons dans leurs choix techniques.
             </p>
             <div className="actions">
-              <a className="btn" href="#contact">
-                Parlons de votre projet
+              <a className="btn" href="/realisations/">
+                Nos réalisations
               </a>
               <a className="btn outline" href="#expertises">
                 Nos expertises
@@ -38,9 +40,16 @@ export default function Home() {
           <Illustration />
         </div>
       </section>
-      <Collection category="services" />
+      <section className="wrap block">
+        <Project project={projects[0]} featured />
+      </section>
+      <div className="soft">
+        <Collection category="services" />
+      </div>
       <Studio />
-      <Collection category="guides" />
+      <div className="soft">
+        <Collection category="guides" />
+      </div>
     </>
   );
 }

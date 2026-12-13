@@ -1,0 +1,23 @@
+.intro {
+  padding-block: clamp(44px, 5vw, 76px);
+  text-align: left;
+}
+.intro h1 {
+  font-size: clamp(2.15rem, 5vw, 4.5rem);
+  margin: 18px 0;
+}
+.intro p {
+  max-width: 64ch;
+  font-size: 1.125rem;
+  margin: 0;
+}
+.links {
+  display: flex;
+  gap: 24px;
+  margin-top: 24px;
+  color: var(--blue);
+  font-weight: 600;
+}
+.links a:hover {
+  text-decoration: underline;
+}

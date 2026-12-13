@@ -19,11 +19,12 @@ export default function Header() {
           <img src="/logo.png" alt="DotPull Studio" />
         </a>
         <nav id="nav" className={open ? "visible" : ""}>
+          <a href="/realisations/">Réalisations</a>
           <a href="/#expertises">Expertises</a>
           <a href="/#studio">Le studio</a>
           <a href="/#guides">Guides pratiques</a>
         </nav>
-        <a className="btn" href="/#contact">
+        <a className="btn" href="#contact">
           Nous contacter
         </a>
         <button

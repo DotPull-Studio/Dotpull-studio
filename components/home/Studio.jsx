@@ -1,6 +1,6 @@
 export default function Studio() {
   return (
-    <section className="soft" id="studio">
+    <section id="studio">
       <div className="wrap split block">
         <div>
           <div className="label">Le studio</div>
