@@ -1,0 +1,74 @@
+.contact {
+  background: var(--surface);
+}
+.contact h2 {
+  margin: 14px 0 18px;
+}
+.contact .intro p {
+  font-size: 1.15rem;
+  max-width: 48ch;
+}
+.contact form label,
+.contact small {
+  display: block;
+}
+.contact form small a {
+  text-decoration: underline;
+  color: var(--blue);
+}
+.contact form button {
+  margin-top: 16px;
+}
+.contact form button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.contact form [role="alert"] {
+  color: #96231c;
+}
+.contact form [role="status"] {
+  font-weight: 600;
+}
+.contact input:not([hidden]),
+.contact textarea {
+  display: block;
+  width: 100%;
+  margin: 5px 0 16px;
+  padding: 10px;
+  border: 1px solid #8797aa;
+  border-radius: 3px;
+  resize: vertical;
+  color: inherit;
+}
+.contact small {
+  font-size: 0.9rem;
+  margin-top: 12px;
+}
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}
+.choices h3 {
+  width: 100%;
+  margin-bottom: 6px;
+  font-size: 1.15rem;
+}
+.choices button {
+  padding: 10px 14px;
+  border: 1px solid #b6c3d1;
+  border-radius: 3px;
+  background: white;
+  color: var(--ink);
+  text-align: left;
+}
+.choices button:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+.choices button[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: white;
+}
