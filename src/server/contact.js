@@ -20,13 +20,46 @@ export function parseContact(data) {
   return { nom: nom.trim(), email, projet: projet.trim(), besoin };
 }
 
-export async function sendContact(
-  { nom, email, projet, besoin },
-  recipient,
-  auth,
-) {
+// Les réponses SMTP brutes peuvent contenir des adresses et des données privées.
+export function smtpDiagnostic(error) {
+  const codes = [
+    "EAUTH",
+    "ENOAUTH",
+    "EOTP",
+    "EDNS",
+    "ECONNECTION",
+    "ESOCKET",
+    "ETLS",
+    "ETIMEDOUT",
+    "EENVELOPE",
+    "EMESSAGE",
+    "EPROTOCOL",
+    "ESTREAM",
+  ];
+  const code = codes.includes(error?.code) ? error.code : "UNKNOWN";
+  const status = error?.responseCode;
+  return Number.isInteger(status) && status >= 400 && status < 600
+    ? `${code}-${status}`
+    : code;
+}
+
+function canRetryConnection(error) {
+  // Ne jamais réessayer après une authentification ou une livraison incertaine.
+  return (
+    error?.code === "EDNS" ||
+    (error?.code === "ETIMEDOUT" &&
+      ["CONNECT_TIMEOUT", "GREETING_TIMEOUT"].includes(error.timeoutType)) ||
+    (error?.command === "CONN" &&
+      ["ECONNREFUSED", "ENETUNREACH", "EHOSTUNREACH"].includes(
+        error.originalCode,
+      ))
+  );
+}
+
+async function deliver(host, mail, auth) {
   const transport = nodemailer.createTransport({
-    host: "smtp.mail.ovh.net",
+    host,
+    name: "dotpull-studio.fr",
     port: 465,
     secure: true,
     auth,
@@ -35,12 +68,27 @@ export async function sendContact(
     socketTimeout: 15000,
   });
 
-  const result = await transport.sendMail({
+  const result = await transport.sendMail(mail);
+  return result.accepted.includes(mail.to);
+}
+
+export async function sendContact(
+  { nom, email, projet, besoin },
+  recipient,
+  auth,
+) {
+  const mail = {
     from: { name: "DotPull Studio", address: auth.user },
     to: recipient,
     replyTo: email,
     subject: `[DotPull Studio] ${besoin || "Demande de projet"}`,
     text: `Nom : ${nom}\nE-mail : ${email}\n\n${projet}`,
-  });
-  return result.accepted.includes(recipient);
+  };
+  try {
+    return await deliver("smtp.mail.ovh.net", mail, auth);
+  } catch (error) {
+    if (!canRetryConnection(error)) throw error;
+    console.warn("[contact] SMTP secours", smtpDiagnostic(error));
+    return deliver("ssl0.ovh.net", mail, auth);
+  }
 }

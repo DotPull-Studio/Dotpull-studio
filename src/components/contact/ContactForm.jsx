@@ -5,6 +5,7 @@ import { company } from "@/config/company";
 export default function ContactForm({ need, sending, setSending }) {
   const [ready, setReady] = useState(false);
   const [status, setStatus] = useState("");
+  const [reference, setReference] = useState("");
   useEffect(() => setReady(true), []);
   useEffect(() => setStatus(""), [need]);
 
@@ -15,16 +16,21 @@ export default function ContactForm({ need, sending, setSending }) {
     const fields = Object.fromEntries(new FormData(form));
     setSending(true);
     setStatus("");
+    setReference("");
     try {
       const response = await fetch("/api/contact/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...fields, besoin: need?.title }),
       });
-      if (response.ok && (await response.json()).sent === true) {
+      const result = await response.json().catch(() => null);
+      if (response.ok && result?.sent === true) {
         form.reset();
         setStatus("sent");
       } else {
+        setReference(
+          result?.code || response.headers.get("x-nf-request-id") || "",
+        );
         setStatus(
           response.status === 429
             ? "limited"
@@ -120,6 +126,7 @@ export default function ContactForm({ need, sending, setSending }) {
         <small role="alert">
           L’envoi n’a pas pu être confirmé. Réessayez ou écrivez directement à{" "}
           <a href={`mailto:${company.email}`}>{company.email}</a>.
+          {reference && <> Référence&nbsp;: {reference}.</>}
         </small>
       )}
     </form>

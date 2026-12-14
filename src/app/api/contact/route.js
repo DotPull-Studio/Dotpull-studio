@@ -1,5 +1,7 @@
 import { company } from "@/config/company";
-import { parseContact, sendContact } from "@/server/contact";
+import { parseContact, sendContact, smtpDiagnostic } from "@/server/contact";
+
+export const runtime = "nodejs";
 
 // Limite locale à chaque instance, sans enregistrer le contenu des messages.
 const recent = new Map();
@@ -16,8 +18,12 @@ function limited(request) {
   return ++entry.count > 5;
 }
 
-function failure(status) {
-  return Response.json({ sent: false }, { status });
+function failure(status, code) {
+  if (code) console.error("[contact]", code);
+  return Response.json(
+    { sent: false, code },
+    { status, headers: { "Cache-Control": "no-store" } },
+  );
 }
 
 export async function POST(request) {
@@ -34,13 +40,13 @@ export async function POST(request) {
 
   const pass = process.env.ZIMBRA_PASSWORD;
   const user = process.env.ZIMBRA_USER?.trim() || company.email;
-  if (!pass || !user || !company.email) return failure(503);
+  if (!pass || !user || !company.email) return failure(503, "CONTACT_CONFIG");
   if (limited(request)) return failure(429);
 
   try {
     const sent = await sendContact(message, company.email, { user, pass });
-    return sent ? Response.json({ sent: true }) : failure(502);
-  } catch {
-    return failure(502);
+    return sent ? Response.json({ sent: true }) : failure(502, "SMTP_REJECTED");
+  } catch (error) {
+    return failure(502, `SMTP_${smtpDiagnostic(error)}`);
   }
 }
