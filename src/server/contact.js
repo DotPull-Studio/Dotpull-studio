@@ -22,25 +22,25 @@ export function parseContact(data) {
 
 export async function sendContact(
   { nom, email, projet, besoin },
-  address,
-  pass,
+  recipient,
+  auth,
 ) {
   const transport = nodemailer.createTransport({
-    host: "smtp.gmail.com",
+    host: "smtp.mail.ovh.net",
     port: 465,
     secure: true,
-    auth: { user: address, pass },
+    auth,
     connectionTimeout: 8000,
     greetingTimeout: 8000,
     socketTimeout: 15000,
   });
 
   const result = await transport.sendMail({
-    from: { name: "DotPull Studio", address },
-    to: address,
+    from: { name: "DotPull Studio", address: auth.user },
+    to: recipient,
     replyTo: email,
     subject: `[DotPull Studio] ${besoin || "Demande de projet"}`,
     text: `Nom : ${nom}\nE-mail : ${email}\n\n${projet}`,
   });
-  return result.accepted.includes(address);
+  return result.accepted.includes(recipient);
 }

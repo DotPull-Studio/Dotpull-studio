@@ -35,9 +35,9 @@ export default function Privacy() {
       </p>
       <p>
         Lors de l’envoi, le serveur du site vérifie les champs et transmet votre
-        demande au studio par e-mail via Gmail. Le site ne conserve pas de copie
-        du message dans une base de données. Les échanges sont conservés dans la
-        messagerie du studio.
+        demande au studio via la messagerie Zimbra d’OVHcloud. Le site ne
+        conserve pas de copie du message dans une base de données. Les échanges
+        sont conservés dans la messagerie du studio.
       </p>
       <p>
         Pour limiter les envois abusifs, le serveur associe temporairement un
@@ -55,8 +55,8 @@ export default function Privacy() {
             répondre aux sollicitations reçues.
           </p>
           <p>
-            Conservation des demandes et des échanges :{" "}
-            <Field value={privacy.contactRetention} />.
+            {privacy.contactRetention ??
+              "Nous conservons les demandes et les échanges dans Zimbra sans avoir fixé de date de suppression. Vous pouvez nous contacter pour demander leur effacement."}
           </p>
         </>
       )}
@@ -64,27 +64,21 @@ export default function Privacy() {
       <p>
         Lors de la consultation d’une page, votre navigateur communique
         notamment votre adresse IP, la page demandée et des informations sur
-        votre navigateur à Vercel, notre hébergeur. Ces informations peuvent
+        votre navigateur à Netlify, notre hébergeur. Ces informations peuvent
         figurer dans ses journaux techniques. Le traitement nécessaire à la
         fourniture et à la sécurisation du site repose sur notre intérêt
         légitime à en assurer le bon fonctionnement.
       </p>
       <p>
-        Le site ne crée pas de journal de navigation distinct de ceux de
-        l’hébergeur.{" "}
-        {privacy.logRetention ? (
-          <>Durée de conservation chez Vercel : {privacy.logRetention}.</>
-        ) : (
-          <>
-            La durée de conservation dépend du type de journal et des options
-            d’hébergement. Vercel publie les{" "}
-            <a href="https://vercel.com/docs/logs/runtime">
-              durées de conservation des journaux d’exécution
-            </a>{" "}
-            selon l’abonnement. Ces durées ne couvrent pas nécessairement les
-            journaux de sécurité de l’hébergeur.
-          </>
-        )}
+        Selon son{" "}
+        <a href="https://www.netlify.com/pdf/netlify-dpa.pdf/">
+          accord de traitement des données
+        </a>
+        , Netlify conserve les journaux de trafic et d’accès à son réseau de
+        diffusion en ligne pendant 30 jours et en archive jusqu’à 13 mois. Les
+        journaux généraux de la plateforme sont conservés 90 jours en ligne et
+        un an hors ligne. Les journaux de sécurité et de lutte contre les abus
+        sont conservés 365 jours en ligne et jusqu’à six ans en archive.
       </p>
       <h2 id="cookies">Cookies et traceurs</h2>
       <p>
@@ -92,40 +86,31 @@ export default function Privacy() {
         d’audience sur ce site. Si vous ouvrez un lien externe, le site de
         destination applique ses propres règles.
       </p>
-      <p>
-        Pour protéger le site contre les requêtes automatisées, Vercel peut
-        demander à votre navigateur de passer un contrôle de sécurité. Si ce
-        contrôle réussit, Vercel crée dans votre navigateur une{" "}
-        <a href="https://vercel.com/docs/vercel-firewall/firewall-concepts#challenge-session">
-          session de sécurité valable une heure
-        </a>{" "}
-        afin d’éviter de répéter le contrôle à chaque page.
-      </p>
       <h2>Destinataires et transferts</h2>
       <p>
-        Pour héberger et sécuriser le site, Vercel Inc. et ses sous-traitants
-        peuvent traiter des données de navigation, dont votre adresse IP, en
-        dehors de l’Espace économique européen (EEE), notamment aux États-Unis.
+        Netlify héberge le site et exécute le service d’envoi du formulaire.
+        Netlify et ses sous-traitants peuvent traiter les données de navigation
+        et les informations du formulaire en dehors de l’Espace économique
+        européen (EEE), notamment aux États-Unis.
       </p>
       <p>
         Dans sa{" "}
-        <a href="https://vercel.com/legal/privacy-notice">
+        <a href="https://www.netlify.com/privacy/">
           politique de confidentialité
         </a>
-        , Vercel déclare avoir obtenu la certification du cadre de protection
+        , Netlify déclare avoir obtenu la certification du cadre de protection
         des données entre l’Union européenne et les États-Unis (Data Privacy
         Framework). Les transferts couverts par cette certification bénéficient
         de la décision d’adéquation de la Commission européenne.
       </p>
       <p>
         Lorsqu’aucune décision d’adéquation ne couvre le transfert, l’
-        <a href="https://vercel.com/legal/dpa">
-          accord de traitement des données de Vercel
+        <a href="https://www.netlify.com/pdf/netlify-dpa.pdf/">
+          accord de traitement des données de Netlify
         </a>{" "}
         prévoit notamment le recours aux clauses contractuelles types de la
-        Commission européenne. Vous pouvez consulter ces dispositions à l’annexe
-        3 de l’accord ou demander une copie des garanties applicables en{" "}
-        <a href="#droits">contactant DotPull Studio</a>.
+        Commission européenne. Vous pouvez demander une copie des garanties
+        applicables en <a href="#droits">contactant DotPull Studio</a>.
       </p>
       {company.email && (
         <>

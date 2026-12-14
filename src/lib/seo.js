@@ -1,6 +1,5 @@
 export const siteUrl = new URL(
-  process.env.SITE_URL ||
-    "https://dotpull-studio.mysticlemur262145.chatgpt.site",
+  process.env.SITE_URL || "https://dotpull-studio.fr",
 );
 export function pageMetadata(path, heading, description) {
   const title = heading + " | DotPull Studio";
