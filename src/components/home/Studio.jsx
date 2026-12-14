@@ -5,10 +5,10 @@ export default function Studio() {
         <div>
           <h2>Le studio</h2>
           <p>
-            DotPull Studio est né de l’envie de créer nos propres outils SaaS et
-            d’aider les entreprises à améliorer leurs façons de travailler. Ce
-            qui nous passionne, c’est de trouver comment simplifier un travail
-            qui se répète, parfois des dizaines de fois par jour.
+            Ce qui nous passionne chez DotPull Studio, c’est de découvrir des
+            métiers différents et de comprendre les problèmes que vous
+            rencontrez. Avec vous, nous traduisons les besoins de vos équipes et
+            de vos clients en fonctionnalités web.
           </p>
           <a className="btn" href="/studio/">
             Découvrir le studio
@@ -19,10 +19,10 @@ export default function Studio() {
           <details open>
             <summary>Comprendre votre métier avant de coder</summary>
             <p>
-              Lors du premier rendez-vous, vous nous montrez comment vous
-              travaillez. Si vous recopiez une commande d’un outil à l’autre,
-              par exemple, nous cherchons avec vous pourquoi. Parfois, un simple
-              réglage suffit à éviter la double saisie.
+              Qui utilisera votre site ou votre application ? Que doit pouvoir
+              faire chaque personne ? Dès le premier rendez-vous, nous précisons
+              ensemble les règles de votre métier et les priorités de la
+              première version.
             </p>
           </details>
           <details>

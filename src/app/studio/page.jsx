@@ -4,7 +4,7 @@ import styles from "./page.module.css";
 export const metadata = pageMetadata(
   "/studio/",
   "Le studio, notre histoire et nos convictions",
-  "Découvrez pourquoi DotPull Studio édite ses propres outils SaaS et comment nous accompagnons entreprises et particuliers dans leurs projets web.",
+  "Découvrez comment DotPull Studio conçoit des sites et applications web à partir des besoins métier de ses clients et développe ses propres produits SaaS.",
 );
 
 export default function StudioPage() {
@@ -16,9 +16,9 @@ export default function StudioPage() {
             <div className="label">DotPull Studio</div>
             <h1>Comprendre votre métier avant de coder</h1>
             <p>
-              Ce qui nous passionne, c’est de découvrir comment vous travaillez,
-              de repérer les tâches répétitives et d’imaginer avec vous celles
-              que l’on pourrait automatiser.
+              Un projet web commence par une question. Qu’est-ce que vos équipes
+              ou vos clients ont du mal à faire aujourd’hui ? La réponse guide
+              la conception de votre site ou de votre application.
             </p>
             <div className="links">
               <a className="btn" href="#approche">
@@ -44,10 +44,17 @@ export default function StudioPage() {
         <h2>À l’origine du studio</h2>
         <div>
           <p>
-            DotPull Studio est né d’une conviction. Les outils numériques
-            doivent s’adapter aux personnes qui les utilisent. Notre passion
-            pour l’automatisation vient de cette envie de leur rendre du temps
-            et de simplifier leur travail.
+            Nous avons créé DotPull Studio par goût du développement web et par
+            curiosité pour les métiers de nos clients. Ce qui nous intéresse,
+            c’est de comprendre les décisions que vous prenez au quotidien et
+            les difficultés que vous rencontrez. Ces échanges nous aident à
+            concevoir des interfaces adaptées à votre activité.
+          </p>
+          <p>
+            Le développement web sur mesure est aujourd’hui au cœur de notre
+            activité. Nous accompagnons les entreprises et les particuliers dans
+            leurs choix techniques, de la conception à la mise en ligne de leur
+            site ou de leur application.
           </p>
           <p>
             Nous voulions pouvoir suivre une idée dans la durée, depuis la
@@ -55,12 +62,6 @@ export default function StudioPage() {
             des usages. C’est pourquoi nous développons et éditons nos propres
             outils SaaS. Nous choisissons le problème à résoudre et nous prenons
             en charge la conception du produit et son évolution.
-          </p>
-          <p>
-            Le studio est aussi né d’une envie de travailler au contact de
-            métiers différents. Nous conseillons les entreprises et les
-            particuliers dans le choix de leurs outils et réalisons leurs sites
-            et applications web sur mesure.
           </p>
         </div>
       </section>

@@ -1,16 +1,14 @@
 .panel {
   display: grid;
-  grid-template-columns: 2fr 3fr;
+  grid-template-columns: 1.15fr 1fr;
   align-items: center;
   gap: 32px;
   margin-top: clamp(44px, 4vw, 64px);
-  padding: 36px 3vw;
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--blue);
-  border-radius: 3px;
+  padding-top: var(--heading-space);
+  border-top: 1px solid var(--line);
 }
 .panel p {
-  margin-top: 8px;
+  margin-top: 14px;
 }
 .panel ul {
   display: grid;
@@ -22,7 +20,7 @@
 .panel li {
   text-align: center;
   padding-inline: 14px;
-  border-left: 1px solid var(--line);
+  font-size: 0.94rem;
 }
 .panel img {
   display: block;
@@ -34,12 +32,8 @@
 @media (max-width: 860px) {
   .panel {
     grid-template-columns: 1fr;
-    padding: 24px 18px;
-    gap: 20px;
+    gap: 28px;
     margin-top: 40px;
-  }
-  .panel li:first-child {
-    border: 0;
   }
   .panel li {
     padding-inline: 6px;

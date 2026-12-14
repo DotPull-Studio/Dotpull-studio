@@ -6,18 +6,6 @@ export default function Expertises() {
     <section id="expertises" className="wrap">
       <h2>{collections.services.title}</h2>
       <div className="cols">
-        <article>
-          <svg aria-hidden="true" viewBox="0 0 32 32">
-            <rect x="3" y="5" width="26" height="22" rx="2" />
-            <path d="M3 11H29M12 11V27M7 8H8M10 8H11M16 16H24M16 20H21" />
-          </svg>
-          <h3>Outils SaaS</h3>
-          <p>
-            Nous créons nos propres outils en ligne. Pour chaque produit, nous
-            identifions une tâche récurrente et cherchons comment la simplifier.
-          </p>
-          <a href="#lola">Découvrir Lola</a>
-        </article>
         {services.map((service) => (
           <article key={service.path}>
             <svg aria-hidden="true" viewBox="0 0 32 32">
@@ -32,6 +20,17 @@ export default function Expertises() {
             <a href={service.path}>{service.linkLabel || service.title}</a>
           </article>
         ))}
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 32 32">
+            <rect x="3" y="5" width="26" height="22" rx="2" />
+            <path d="M3 11H29M12 11V27M7 8H8M10 8H11M16 16H24M16 20H21" />
+          </svg>
+          <h3>Outils SaaS</h3>
+          <p>
+            Nous développons et éditons nos propres produits SaaS. Les besoins
+            des utilisateurs guident leur conception et leur évolution.
+          </p>
+        </article>
       </div>
       <Tools />
     </section>

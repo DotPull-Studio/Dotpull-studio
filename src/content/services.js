@@ -7,7 +7,7 @@ export const services = [
     description:
       "DotPull Studio crée des sites et applications web sur mesure pour les entreprises et les particuliers, du portfolio personnel à l’espace client.",
     summary:
-      "Nous réalisons des portfolios personnels, des sites vitrines, des espaces clients et des applications web sur mesure.",
+      "Nous développons des sites et applications web sur mesure, adaptés à vos usages et conçus pour évoluer avec vos besoins.",
     intro:
       "Vous souhaitez partager vos créations ou permettre à vos clients de suivre leurs commandes ? Nous créons des sites et des applications web pour les particuliers et les entreprises.",
     sections: [

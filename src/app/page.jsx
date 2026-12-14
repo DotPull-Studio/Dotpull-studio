@@ -6,8 +6,8 @@ import Lola from "@/components/projects/Lola";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
   "/",
-  "Création d’outils SaaS, développement web et conseil",
-  "DotPull Studio crée ses propres outils SaaS et propose du développement web sur mesure et des conseils techniques aux entreprises et aux particuliers.",
+  "Développement web sur mesure, conseil et édition SaaS",
+  "DotPull Studio développe des sites et applications web adaptés à votre métier, conseille les entreprises et les particuliers et édite ses propres outils SaaS.",
 );
 export default function Home() {
   return (
@@ -16,11 +16,11 @@ export default function Home() {
         <div className="wrap">
           <div className="intro">
             <strong>DotPull Studio</strong>
-            <h1>Sites et applications web sur mesure</h1>
+            <h1>Le développement web au service de votre métier</h1>
             <p>
-              Du portfolio au site de réservation, nous concevons des sites
-              pour les entreprises et les particuliers. Nous vous conseillons
-              sur le choix de vos outils et éditons nos propres solutions SaaS.
+              Nous concevons des sites et applications web sur mesure pour les
+              entreprises et les particuliers. Nous vous conseillons dans vos
+              choix techniques et éditons nos propres produits SaaS.
             </p>
             <div className="links">
               <a className="btn" href="#contact">

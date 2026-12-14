@@ -17,10 +17,13 @@ export default function Tools() {
   return (
     <section className={styles.panel} aria-labelledby="outils">
       <div>
-        <h3 id="outils">Outils de gestion</h3>
+        <h3 id="outils">
+          Relier votre application web à vos outils de gestion
+        </h3>
         <p>
-          Le studio et ses partenaires travaillent aussi avec Odoo et
-          Salesforce.
+          Avec nos partenaires, nous étudions comment intégrer votre application
+          à votre environnement de travail. Nous définissons avec vous les
+          informations à partager et les droits d’accès de chaque utilisateur.
         </p>
       </div>
       <ul>
